@@ -1,0 +1,6 @@
+@import "tailwindcss";
+@config "../tailwind.config.js";
+
+body {
+  @apply antialiased text-slate-900;
+}
